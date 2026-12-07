@@ -9,12 +9,20 @@ edition: "1. Auflage"
 lang: de-DE
 
 # Identifikation
+# ---- ISBN (je Ausgabe eine eigene Nummer) ---------------------
+# Hinweis: KDP vergibt für Paperback und Hardcover auf Wunsch
+# kostenlose ISBN, die aber an KDP gebunden sind. Für das E-Book
+# verlangt KDP keine ISBN. Eigene ISBN nötig, wenn du verlagsweit
+# unabhängig bleiben willst.
 identifier: https://consciouspath.pub/politisches-profil-staatsarchitektur
 identifiers:
-  # ISBNs noch nicht vergeben – Platzhalter für spätere Ergänzung
-  isbn_paperback: ""
-  isbn_hardcover: ""
-  # isbn_ebook bewusst ausgelassen oder leer
+  isbn:
+    paperback: "9798245023977"
+    hardcover: "9798245031392"
+  asin:
+    ebook: "B0GHBN1TKK"
+    paperback: "B0GJ3Q35S3"
+    hardcover: "B0GJ334VLR"
 
 # Verlag
 publisher: "Conscious Path Publishing"
